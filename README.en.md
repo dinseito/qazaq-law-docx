@@ -13,13 +13,15 @@ A contract in Kazakh, Russian and English in three parallel columns. An order wh
 **Contract documents** (agreements, amendments, public offers, regulations):
 - one, two or three languages in parallel columns of an invisible table;
 - multi-level automatic numbering `1.` / `1.1.` / `1.1.1.` in a separate narrow column, with no numbers in the language columns;
-- Times New Roman 12, margins 3 / 1 / 2 / 2 cm, page numbers as "1/x".
+- 12 pt font, margins 3 / 1 / 2 / 2 cm, page numbers as "1/x".
 
 **Internal corporate documents** (orders, resolutions, certificates, letters, acts, applications, powers of attorney) under the Rules on Documentation approved by Order No. 236 of the Minister of Culture and Sports of Kazakhstan dated 25 August 2023:
 - 14 pt font, items `1.` and sub-items `1)`, page number at the top centre from the second page;
-- language versions on separate sheets with one number and date (para. 15 of the Rules);
+- each language version starts on a new page, with one number and date and continuous page numbering (para. 15 of the Rules);
 - order structure: heading, preamble, ORDER (ПРИКАЗЫВАЮ / БҰЙЫРАМЫН), responsible person and deadline for each action, supervision clause last;
 - dates in words, signature block without "for" signatures or facsimiles, approval stamp, "prepared by" note, certified copy.
+
+**Before starting**, the skill asks which font to use (Times New Roman or Arial, para. 31 of the Rules) and whether the document will be printed double-sided. For double-sided printing it turns on mirror margins so that the wide margin on the back is at the binding edge (para. 7 of the Rules).
 
 The [mapping table](docs/pravila-mapping.md) links each rule of the skill to the relevant paragraph of the Rules (in Russian). Requirements that apply only to government bodies are left out.
 
@@ -63,7 +65,7 @@ The skill handles formatting. The content, terms and legal references must be ch
 
 [LinkedIn](https://www.linkedin.com/in/dinmuhammed/)
 
-Suggestions and feedback are welcome in Issues.
+Questions and ideas: [Discussions](https://github.com/dinseito/qazaq-law-docx/discussions). Bugs: [Issues](https://github.com/dinseito/qazaq-law-docx/issues).
 
 ## License
 

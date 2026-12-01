@@ -1,0 +1,33 @@
+name: Ошибка в работе навыка / Bug report
+description: Навык оформил документ не по правилам или не сработал
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Спасибо, что сообщаете об ошибке. Не прикладывайте документы с персональными данными и реквизитами реальных компаний.
+        Вопросы и идеи лучше задавать в Discussions.
+  - type: textarea
+    id: request
+    attributes:
+      label: Что вы попросили / Your request
+      description: Текст запроса к Claude
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Что получилось / What happened
+      description: Что в оформлении не так. Можно приложить скриншот
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Как должно быть / Expected
+      description: Если правило основано на норме, укажите пункт Правил или другого акта
+  - type: input
+    id: where
+    attributes:
+      label: Где использовали / Environment
+      description: "Например: Claude веб, Claude Code, модель"

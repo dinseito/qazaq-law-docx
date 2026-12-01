@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use or adapt this skill, please credit the author as below."
+title: "qazaq-law-docx: Claude skill for formatting Kazakhstan legal documents in Word"
+type: software
+authors:
+  - given-names: Dinmuhammed
+    family-names: Baltabay
+    website: "https://www.linkedin.com/in/dinmuhammed/"
+repository-code: "https://github.com/dinseito/qazaq-law-docx"
+license: CC-BY-4.0
+version: 1.1.0
+date-released: 2026-12-01
+keywords:
+  - claude
+  - claude-skills
+  - kazakhstan
+  - legal
+  - docx
